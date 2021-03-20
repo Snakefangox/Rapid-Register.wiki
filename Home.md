@@ -1,8 +1,8 @@
 Quick run down of the basics in the likely case I forget how this works. You're free to use it but be warned it's weird.
 
-So to start, this thing registers every field in classes that are annotated with `@RegisterContents` and passed into RapidRegister.register().
+So to start, this thing registers every static field in classes that are annotated with `@RegisterContents` and passed into RapidRegister.register().
 The field name is used as the path, $ are replaced with / to allow fancy directory stuff. 
-You can use @Exclude to mark a field that should not be registered.
+You can use `@Exclude` to mark a field that should not be registered.
 
 Some types that only need an Identifier, primarily sound events, can be left blank and non-final and will be filled in at runtime.
 
